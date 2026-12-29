@@ -1,0 +1,6 @@
+# Your own commands: they can hold server names and folder paths
+commands.json
+commands.json.bak*
+
+# Created by the app while it runs
+logs/

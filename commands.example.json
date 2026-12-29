@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Say hello",
+    "folder": "C:\\",
+    "command": "echo Hello from cmds\necho This is step two"
+  },
+  {
+    "name": "My website",
+    "folder": "C:\\path\\to\\website",
+    "command": "npm install\nnpm run dev",
+    "group": "My project",
+    "port": 3000,
+    "url": "http://localhost:3000"
+  },
+  {
+    "name": "My database",
+    "folder": "C:\\path\\to\\docker",
+    "command": "docker compose up -d",
+    "group": "My project",
+    "shell": "powershell"
+  },
+  {
+    "name": "Tunnel to my server",
+    "folder": "C:\\",
+    "command": "ssh -N -L 8025:127.0.0.1:8025 my-server",
+    "sshKey": "C:\\Users\\you\\.ssh",
+    "port": 8025,
+    "url": "http://localhost:8025"
+  }
+]

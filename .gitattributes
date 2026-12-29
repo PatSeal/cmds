@@ -1,0 +1,4 @@
+# Keep these files byte for byte (launcher.ps1 needs its UTF-8 BOM, .bat needs Windows line endings)
+*.ps1 -text
+*.bat -text
+*.ico binary
