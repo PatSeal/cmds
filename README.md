@@ -1,3 +1,5 @@
+<img src="icon.png" alt="cmds icon: a hand-drawn >-< face in a box" width="128">
+
 # cmds
 
 A small Windows app that saves the commands you always forget, and starts or stops them with one click.
@@ -56,5 +58,6 @@ They are saved in `commands.json`, next to the app. Git ignores this file, becau
 | `launcher.ps1` | The app |
 | `cmds.bat` | Opens the app |
 | `cmds.ico` | App icon |
+| `icon.png` | The same icon, shown in this README |
 | `commands.example.json` | Example commands |
 | `logs/` | Output of your commands, created by the app |
